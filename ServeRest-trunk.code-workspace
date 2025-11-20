@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../apache-jmeter-5.6.3/apache-jmeter-5.6.3/bin/examples/Ejercicios/ServeRest-trunk/ServeRest-trunk"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
